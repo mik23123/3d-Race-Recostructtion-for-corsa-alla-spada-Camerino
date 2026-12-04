@@ -1,0 +1,5 @@
+.env
+.env.*
+assets/js/config.js
+supabase/
+dist/
